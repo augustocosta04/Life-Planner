@@ -1,5 +1,7 @@
 # Life Planner
 
+🌐 [Read in English](README.en.md) | **Português**
+
 Aplicação web pessoal **offline-first** e **multi-ano** para organizar rotina, estudos, finanças, saúde, projetos, lazer e metas em um único lugar — com sincronização em nuvem entre PC e celular via **Firebase**, integração somente leitura com **Google Calendar & Gmail**, suporte a **PWA** e dois estilos visuais alternáveis (**Fichário Moderno** e **Clássico**).
 
 ---
